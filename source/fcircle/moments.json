@@ -1,12 +1,28 @@
 {
   "statistical_data": {
     "friends_num": 39,
-    "active_num": 12,
-    "error_num": 27,
-    "article_num": 264,
-    "last_updated_time": "2026-12-03 18:13:43"
+    "active_num": 13,
+    "error_num": 26,
+    "article_num": 267,
+    "last_updated_time": "2026-12-04 15:11:21"
   },
   "article_data": [
+    {
+      "title": "Memos 升级把 API v1 砍了，说说广场这样迁过来",
+      "link": "https://dusays.com/posts/901/",
+      "author": "杜老师说",
+      "avatar": "https://cdn.dusays.com/avatar.png",
+      "created": "2026-12-04",
+      "updated": "2026-12-04"
+    },
+    {
+      "title": "12月04日，星期五, 每天60秒读懂全世界！",
+      "link": "https://www.nmwbk.com/2026/12/04/7796.html",
+      "author": "牛魔博客",
+      "avatar": "https://oss.nmwbk.com/wp-content/uploads/2020/10/20201010141735736.png",
+      "created": "2026-12-04",
+      "updated": "2026-12-04"
+    },
     {
       "title": "12月03日，星期四, 每天60秒读懂全世界！",
       "link": "https://www.nmwbk.com/2026/12/03/7795.html",
@@ -20,6 +36,14 @@
       "link": "https://www.nmwbk.com/2026/12/02/7794.html",
       "author": "牛魔博客",
       "avatar": "https://oss.nmwbk.com/wp-content/uploads/2020/10/20201010141735736.png",
+      "created": "2026-12-02",
+      "updated": "2026-12-02"
+    },
+    {
+      "title": "ScreenStudio 1.2 截图与录屏工坊发布",
+      "link": "https://www.lyshark.com/post/ff79ad49.html",
+      "author": "LyShark - 孤风洗剑",
+      "avatar": "https://www.lyshark.com/images/baidu_logo.png",
       "created": "2026-12-02",
       "updated": "2026-12-02"
     },
