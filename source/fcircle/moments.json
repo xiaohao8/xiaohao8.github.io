@@ -3,10 +3,18 @@
     "friends_num": 39,
     "active_num": 13,
     "error_num": 26,
-    "article_num": 272,
-    "last_updated_time": "2026-12-07 17:58:45"
+    "article_num": 274,
+    "last_updated_time": "2026-12-08 07:46:11"
   },
   "article_data": [
+    {
+      "title": "12月08日，星期二, 每天60秒读懂全世界！",
+      "link": "https://www.nmwbk.com/2026/12/08/7800.html",
+      "author": "牛魔博客",
+      "avatar": "https://oss.nmwbk.com/wp-content/uploads/2020/10/20201010141735736.png",
+      "created": "2026-12-08",
+      "updated": "2026-12-08"
+    },
     {
       "title": "12月07日，星期一, 每天60秒读懂全世界！",
       "link": "https://www.nmwbk.com/2026/12/07/7799.html",
@@ -20,6 +28,14 @@
       "link": "https://blog.zhheo.com/p/4nof3lib.html",
       "author": "张洪Heo",
       "avatar": "https://img.zhheo.com/i/2022/08/19/62ff32fa28da1.png",
+      "created": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "title": "ContractAgent 1.5 合律合同审查智能体发布",
+      "link": "https://www.lyshark.com/post/d9aa3372.html",
+      "author": "LyShark - 孤风洗剑",
+      "avatar": "https://www.lyshark.com/images/baidu_logo.png",
       "created": "2026-12-07",
       "updated": "2026-12-07"
     },
