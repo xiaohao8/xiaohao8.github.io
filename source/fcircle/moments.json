@@ -1,10 +1,10 @@
 {
   "statistical_data": {
     "friends_num": 39,
-    "active_num": 12,
-    "error_num": 27,
-    "article_num": 279,
-    "last_updated_time": "2026-12-11 09:59:40"
+    "active_num": 11,
+    "error_num": 28,
+    "article_num": 280,
+    "last_updated_time": "2026-12-12 02:00:31"
   },
   "article_data": [
     {
@@ -12,6 +12,14 @@
       "link": "https://www.nmwbk.com/2026/12/11/7802.html",
       "author": "牛魔博客",
       "avatar": "https://oss.nmwbk.com/wp-content/uploads/2020/10/20201010141735736.png",
+      "created": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "title": "从 ZeroTier 换到 Tailscale：延迟从 880ms 降到 19ms",
+      "link": "https://blog.zhheo.com/p/u8je6eib.html",
+      "author": "张洪Heo",
+      "avatar": "https://img.zhheo.com/i/2022/08/19/62ff32fa28da1.png",
       "created": "2026-12-11",
       "updated": "2026-12-11"
     },
